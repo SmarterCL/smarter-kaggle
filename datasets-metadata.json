@@ -1,0 +1,10 @@
+{
+  "title": "SmarterOS v5 - Bio-AI & Commerce Dataset",
+  "id": "smarteros/smarteros-dataset",
+  "licenses": [{"name": "CC0-1.0"}],
+  "subtitle": "Crossborder Commerce ML Dataset",
+  "description": "Dataset para SmarterOS v5: Interacciones Bio-AI, Productos Crossborder CL/AR, Transacciones y ML features. Ideal para modelos predictivos en Organoid Intelligence y Commerce Latam.",
+  "keywords": ["smarteros", "bio-ai", "latam", "crossborder", "commerce", "machine-learning", "odoo", "supabase"],
+  "collaborators": ["smarteros"],
+  "language": "es"
+}

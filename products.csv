@@ -1,0 +1,21 @@
+product_id,product_name,category,source_region,price_clp,price_ars,stock_qty,lead_time_days,vendor_id,smarteros_score
+SKU-001,Plan Startup Mensual,software,CL,29990,12000,500,0,vendor_cloud_01,0.95
+SKU-002,Plan Comercio Mensual,software,CL,49990,20000,300,0,vendor_cloud_01,0.92
+SKU-003,Plan Empresa Mensual,software,CL,99990,40000,100,1,vendor_cloud_01,0.88
+SKU-004,Token API - 1000 llamadas,api,CL,15000,6000,10000,0,vendor_api_01,0.97
+SKU-005,Token API - 10000 llamadas,api,CL,120000,48000,5000,0,vendor_api_01,0.96
+SKU-006,Integración Odoo Enterprise,integration,CL,250000,100000,50,3,vendor_odoo_01,0.85
+SKU-007,Módulo SII Facturación,compliance,CL,89000,35600,200,1,vendor_compliance_01,0.91
+SKU-008,Módulo AFIP Legalización,compliance,AR,75000,30000,150,2,vendor_compliance_02,0.89
+SKU-009,Chatwoot Inbox Premium,crm,CL,45000,18000,400,0,vendor_crm_01,0.93
+SKU-010,Dashboard Grafana Pro,analytics,CL,65000,26000,250,1,vendor_analytics_01,0.9
+SKU-011,n8n Cloud Business,automation,CL,55000,22000,350,0,vendor_automation_01,0.94
+SKU-012,Supabase Pro Tier,database,CL,75000,30000,200,1,vendor_database_01,0.92
+SKU-013,Certificado SSL Wildcard,security,US,120000,48000,1000,1,vendor_security_01,0.98
+SKU-014,Hardware Token Físico,security,CN,35000,14000,75,15,vendor_hardware_01,0.82
+SKU-015,Consultoría Implementación 10hrs,service,CL,250000,100000,20,5,vendor_service_01,0.87
+SKU-016,Capacitación Remote - 5 usuarios,training,CL,150000,60000,30,2,vendor_training_01,0.86
+SKU-017,Dominio .CL Anual,infrastructure,CL,15000,6000,9999,0,vendor_domain_01,0.99
+SKU-018,VPS Premium 4CPU/16GB,infrastructure,US,85000,34000,50,1,vendor_vps_01,0.91
+SKU-019,Backup Automatizado S3,storage,US,25000,10000,500,0,vendor_storage_01,0.95
+SKU-020,Soporte 24/7 Premium,support,CL,120000,48000,100,0,vendor_support_01,0.88

@@ -1,0 +1,16 @@
+timestamp,prompt_text,sentiment_score,intent_category,tokens_count,stimulus_type,electrode_coordinates,voltage_amplitude,frequency_hz,raw_spikes_count,latency_ms,active_electrodes_map,burst_duration,node_id,timestamp_clt,vps_load_cpu,vps_load_ram,outcome_status
+2026-03-08 14:30:15,"Pago Flow rechazado por el banco",-0.85,fintech,24,electrical,"[12,45]",0.5,100,1240,45,"[12,13,14,45,46,47]",120,CL1,2026-03-08T14:30:15-03:00,23,41,High_Activity
+2026-03-08 14:32:22,"Stock disponible en Odoo para SKU-001",0.45,logistics,18,electrical,"[05,10]",0.3,80,320,78,"[05,06,10,11]",85,CL1,2026-03-08T14:32:22-03:00,18,38,Low_Activity
+2026-03-08 14:35:45,"Validar credencial SII para factura电子",0.92,compliance,32,electrical,"[08,22]",0.6,120,1850,32,"[08,09,22,23,24,30]",145,CL1,2026-03-08T14:35:45-03:00,31,52,High_Activity
+2026-03-08 14:38:10,"Consulta AFIP - Constancia de inscripción",0.68,crossborder,28,electrical,"[15,18]",0.4,90,560,65,"[15,16,17,18]",95,AR1,2026-03-08T14:38:10-03:00,21,44,Medium_Activity
+2026-03-08 14:41:55,"Orden de compra #4521 confirmada",0.78,ecommerce,22,electrical,"[20,25]",0.5,100,980,48,"[20,21,25,26,30]",110,CL1,2026-03-08T14:41:55-03:00,25,47,High_Activity
+2026-03-08 14:45:30,"Error en módulo de inventario Odoo",-0.72,support,35,electrical,"[03,08]",0.35,70,210,85,"[03,04,08,09]",75,CL1,2026-03-08T14:45:30-03:00,42,63,Low_Activity
+2026-03-08 14:50:12,"Predicción de demanda para producto Q1-2026",0.55,analytics,42,electrical,"[30,35]",0.55,110,1420,38,"[30,31,32,35,36,40]",130,CL1,2026-03-08T14:50:12-03:00,38,58,High_Activity
+2026-03-08 14:55:48,"Chatwoot: Nuevo lead desde formulario web",0.82,crm,26,electrical,"[11,14]",0.45,95,720,52,"[11,12,14,15,20]",100,AR1,2026-03-08T14:55:48-03:00,28,45,Medium_Activity
+2026-03-08 15:00:05,"Webhook n8n: Orden completada exitosamente",0.91,automation,20,electrical,"[25,28]",0.6,115,1680,28,"[25,26,27,28,29,33]",140,CL1,2026-03-08T15:00:05-03:00,22,40,High_Activity
+2026-03-08 15:05:22,"Token Kaggle actualizado - Dataset listo",0.75,mlops,18,electrical,"[40,42]",0.5,100,890,55,"[40,41,42,43,50]",105,CL1,2026-03-08T15:05:22-03:00,19,35,Medium_Activity
+2026-03-08 15:10:40,"Sincronización n8n → Supabase completada",0.88,data,24,electrical,"[33,36]",0.55,108,1250,42,"[33,34,35,36,37,41]",125,CL1,2026-03-08T15:10:40-03:00,24,42,High_Activity
+2026-03-08 15:15:15,"Alerta: Servidor Odoo con alta latencia",-0.65,monitoring,30,electrical,"[02,06]",0.3,65,150,95,"[02,03,06,07]",70,CL1,2026-03-08T15:15:15-03:00,78,82,Low_Activity
+2026-03-08 15:20:50,"Firma digital aplicada a documento tributario",0.95,compliance,38,electrical,"[50,55]",0.65,125,2100,25,"[50,51,52,53,54,55,60]",155,CL1,2026-03-08T15:20:50-03:00,26,48,High_Activity
+2026-03-08 15:25:30,"Biometric authentication successful",0.89,security,15,electrical,"[60,62]",0.4,88,480,60,"[60,61,62,63,70]",90,AR1,2026-03-08T15:25:30-03:00,15,32,Medium_Activity
+2026-03-08 15:30:18,"MCP Server: Nueva conexión establecida",0.7,infrastructure,22,electrical,"[65,68]",0.45,92,640,58,"[65,66,67,68,72]",98,CL1,2026-03-08T15:30:18-03:00,20,38,Medium_Activity
